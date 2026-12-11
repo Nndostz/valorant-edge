@@ -316,6 +316,6 @@ opening a support request.
 
 ---
 
-*valorant-edge · Updated 2026-12-10 · Shared under the MIT License*
+*valorant-edge · Updated 2026-12-11 · Shared under the MIT License*
 
-<!-- updated 2026-12-10 -->
+<!-- updated 2026-12-11 -->
