@@ -316,4 +316,4 @@ opening a support request.
 
 ---
 
-*valorant-edge · Updated 2026-12-14 · Shared under the MIT License*
+*valorant-edge · Updated 2026-12-15 · Shared under the MIT License*
